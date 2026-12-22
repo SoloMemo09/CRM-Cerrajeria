@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial Admin - Cerrajería ALBA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="historial-admin">
+  <div class="admin-layout">
+    <aside class="sidebar" data-layout="sidebar" data-fallback-role="Administrador" data-active="pedidos"></aside>
+
+    <main class="main-content">
+      <div class="admin-header">
+        <h1>Historial de Pedidos</h1>
+        <span class="admin-welcome">Administrador</span>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>ID Pedido</th>
+              <th>Fecha</th>
+              <th>Estado Pedido</th>
+              <th>Total</th>
+              <th>Dirección de Envío</th>
+              <th>Estado de Envío</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-historial"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

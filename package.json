@@ -1,0 +1,34 @@
+{
+  "name": "cerrajeria-alba",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de tienda y gestion para Cerrajeria ALBA",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm run dev --workspace @cerrajeria-alba/backend",
+    "dev:web": "npm run dev --workspace @cerrajeria-alba/frontend",
+    "build": "npm run build --workspace @cerrajeria-alba/backend",
+    "start": "npm run start --workspace @cerrajeria-alba/backend",
+    "db:migrate": "npm run db:migrate --workspace @cerrajeria-alba/backend",
+    "db:seed": "npm run db:seed --workspace @cerrajeria-alba/backend",
+    "db:setup": "npm run db:setup --workspace @cerrajeria-alba/backend",
+    "typecheck": "npm run typecheck --workspace @cerrajeria-alba/backend",
+    "lint": "npm run lint --workspace @cerrajeria-alba/backend",
+    "lint:fix": "npm run lint:fix --workspace @cerrajeria-alba/backend",
+    "test": "npm run test --workspaces --if-present",
+    "test:watch": "npm run test:watch --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

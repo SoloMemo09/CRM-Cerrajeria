@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validar Pago - Cerrajería ALBA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="pago">
+  <header class="header" data-layout="header"></header>
+
+  <main class="tienda-container">
+    <form id="form-pago" class="form-card checkout-form">
+      <h2>Validar Pago</h2>
+      <p class="form-hint">Pago simulado de demostración. No ingreses números de tarjeta, fechas de vencimiento, CVV ni claves bancarias.</p>
+
+      <fieldset class="payment-methods">
+        <legend>Método de pago</legend>
+        <label class="radio-option">
+          <input type="radio" name="metodo_pago" value="Tarjeta simulada" checked>
+          Tarjeta simulada
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="metodo_pago" value="Transferencia simulada">
+          Transferencia simulada
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="metodo_pago" value="Efectivo en tienda">
+          Efectivo en tienda
+        </label>
+      </fieldset>
+
+      <label for="referencia">Referencia simulada (opcional)</label>
+      <input type="text" id="referencia" name="referencia" maxlength="40" placeholder="Ej. ALBA-2025-001">
+
+      <button type="submit">Confirmar pago simulado</button>
+      <p id="mensaje" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="footer" data-layout="footer"></footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

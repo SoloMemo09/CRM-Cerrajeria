@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Ventas - Cerrajería ALBA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="panel">
+  <div class="admin-layout">
+    <aside class="sidebar" data-layout="sidebar" data-role="Ventas" data-active="productos"></aside>
+
+    <main class="main-content">
+      <div class="admin-header">
+        <h1>Panel - Ventas</h1>
+        <span class="admin-welcome">Bienvenido, Ventas</span>
+      </div>
+
+      <div class="dashboard-grid">
+        <a href="stock.html" class="dash-card">
+          <div class="dash-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h2 class="dash-card-title">Consultar Productos</h2>
+          <p class="dash-card-desc">Revisa el stock y los precios disponibles.</p>
+        </a>
+
+        <a href="historial_admin.html" class="dash-card">
+          <div class="dash-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          </div>
+          <h2 class="dash-card-title">Historial de Pedidos</h2>
+          <p class="dash-card-desc">Consulta los pedidos y actualiza el estado de envío.</p>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

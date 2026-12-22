@@ -1,0 +1,16 @@
+{
+  "name": "@cerrajeria-alba/frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend estatico de Cerrajeria ALBA (HTML/CSS/JS vanilla)",
+  "scripts": {
+    "dev": "serve . -l 3001",
+    "start": "serve . -l 3001",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "vitest": "^5.1.2"
+  }
+}

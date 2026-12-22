@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Empleado - Cerrajería ALBA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="panel">
+  <div class="admin-layout">
+    <aside class="sidebar" data-layout="sidebar" data-role="Empleado" data-active="editar-productos"></aside>
+
+    <main class="main-content">
+      <div class="admin-header">
+        <h1>Panel - Empleado</h1>
+        <span class="admin-welcome">Bienvenido, Empleado</span>
+      </div>
+
+      <div class="dashboard-grid">
+        <a href="editar_prod.html" class="dash-card">
+          <div class="dash-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+            </svg>
+          </div>
+          <h2 class="dash-card-title">Editar Productos</h2>
+          <p class="dash-card-desc">Actualiza precios, descripciones y stock existentes.</p>
+        </a>
+
+        <a href="historial_admin.html" class="dash-card">
+          <div class="dash-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          </div>
+          <h2 class="dash-card-title">Historial de Pedidos</h2>
+          <p class="dash-card-desc">Revisa los pedidos y su estado de envío.</p>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
