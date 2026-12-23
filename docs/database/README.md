@@ -11,7 +11,9 @@ Estado de implementación:
 - Runner transaccional y con historial en `backend/src/shared/db/migrator.ts` (`schema_migrations`, `schema_seeds`).
 - CLI de base de datos en `backend/src/db/cli.ts` y scripts `db:migrate`, `db:seed` y `db:setup`.
 - Vinculación en tiempo de ejecución mediante `DATABASE_URL` y `createRuntimeDatabase` en `backend/src/shared/db/database.ts`.
-- Ejecución contra un proyecto Supabase remoto pendiente de credenciales reales; el repositorio ya está preparado para aplicarla.
+- Base de desarrollo en Supabase vinculada: esquema, catálogo e historial de migraciones/seeds aplicados; `db:setup` verificado sin pendientes.
+- Tablas con RLS restrictiva (sin políticas) y permisos de `anon`/`authenticated` revocados; el backend accede por conexión directa como propietario y aplica su RBAC.
+- Endpoints de salud y catálogo verificados contra la base remota.
 
 ## Panorama general de datos
 
@@ -201,9 +203,9 @@ RETURNING id_usuario, correo, tipo_usuario;
 
 ## Lista de verificación de cierre
 
-- [ ] Proyecto Supabase creado y `DATABASE_URL` configurada en `backend/.env`.
-- [ ] `npm run db:setup` ejecutado contra Supabase sin errores.
-- [ ] Primer administrador promovido y login con rol `Administrador` confirmado.
+- [x] Proyecto Supabase vinculado y `DATABASE_URL` configurada en `backend/.env`.
+- [x] `npm run db:setup` ejecutado contra Supabase sin errores (migración y seed omitidos por historial).
+- [x] Primer administrador promovido en la base de desarrollo.
 - [ ] Flujos de compra, historial, envío y pago simulado validados contra la base remota.
 - [ ] Secretos JWT propios configurados y `CORS_ORIGIN` ajustado al entorno.
 - [ ] Backups y monitoreo de Supabase activos antes de producción.

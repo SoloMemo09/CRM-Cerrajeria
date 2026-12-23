@@ -1,11 +1,6 @@
 node_modules/
-.agents/
 dist/
 coverage/
 package-lock.json
 frontend/
 docs/capturas/
-Features/
-AGENTS.md
-opencode.json
-skills-lock.json

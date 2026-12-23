@@ -31,9 +31,8 @@ La organización del repositorio sigue el **Modelo C4** (Contexto, Contenedores,
 │   ├── architecture/         # Documentación C4
 │   ├── database/             # Panorama y plan de Supabase
 │   └── capturas/             # Capturas de referencia visual
-├── Features/                 # Tareas del proyecto
-├── AGENTS.md                 # Guía para agentes
-└── opencode.json             # Configuración de OpenCode (MCP Context7)
+├── README.md                 # Descripción, inicio rápido y estado del proyecto
+└── plan.md                   # Roadmap de evolución a v1.0
 ```
 
 ## Principios
